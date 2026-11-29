@@ -1,7 +1,7 @@
 {
   "scope": "fall_2026",
   "name": "Fall 2026",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "entries": [
     {
       "rank": "1",
@@ -419,14 +419,14 @@
     },
     {
       "rank": "70",
-      "player": "Duskouid",
-      "score": "733673",
+      "player": "PEK121",
+      "score": "733757",
       "source": "ei_worker"
     },
     {
       "rank": "71",
-      "player": "PEK121",
-      "score": "733451",
+      "player": "Duskouid",
+      "score": "733673",
       "source": "ei_worker"
     },
     {
