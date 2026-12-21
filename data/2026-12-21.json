@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-21",
+  "complete": false,
+  "observed_entries": 100,
+  "entries": [
+    {
+      "rank": "1",
+      "player": "HickChickspresso",
+      "score": "34163211",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "2",
+      "player": "SpaceCowboy5150",
+      "score": "34160591",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "3",
+      "player": "tlvinnie",
+      "score": "34138940",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "4",
+      "player": "JucyLucyTheCatMum",
+      "score": "34121946",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "5",
+      "player": "Xander541",
+      "score": "33825045",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "6",
+      "player": "Bullspresso",
+      "score": "33752136",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "7",
+      "player": "lashes77",
+      "score": "33726269",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "8",
+      "player": "BrnEydGrlpresso",
+      "score": "33714033",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "9",
+      "player": "x_Tarik_x",
+      "score": "33634017",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "10",
+      "player": "♥︎chrispresso♥︎",
+      "score": "33614708",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "11",
+      "player": "Rosa7Spresso",
+      "score": "33612812",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "12",
+      "player": "NightHawkRVA",
+      "score": "33547241",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "13",
+      "player": "DisapprovingCat9",
+      "score": "33459339",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "14",
+      "player": "L0st.T",
+      "score": "33362498",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "15",
+      "player": "",
+      "score": "33360789",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "16",
+      "player": "d4g0r",
+      "score": "33358694",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "17",
+      "player": "RallyXpresso",
+      "score": "33346631",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "18",
+      "player": "PEK121",
+      "score": "33328863",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "19",
+      "player": "|ama.",
+      "score": "33298066",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "20",
+      "player": "DistancedRelative",
+      "score": "33283943",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "21",
+      "player": "SmylieKylie86",
+      "score": "33261934",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "22",
+      "player": "TabbyTheLucysCat",
+      "score": "33244228",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "23",
+      "player": "ooRenegade",
+      "score": "33242471",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "24",
+      "player": "MEATYJ0E",
+      "score": "33202060",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "25",
+      "player": "Halceyx",
+      "score": "33057476",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "26",
+      "player": "Bunnythechick",
+      "score": "32979725",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "27",
+      "player": "ooVàlkyrie",
+      "score": "32952146",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "28",
+      "player": "A–Whale",
+      "score": "32920403",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "29",
+      "player": "ShaheenPFalcon",
+      "score": "32885591",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "30",
+      "player": "— Clyde —",
+      "score": "32845995",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "31",
+      "player": "tryfe1",
+      "score": "32737370",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "32",
+      "player": "SatiricalPotential27",
+      "score": "32723789",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "33",
+      "player": "SleepyLocomotive",
+      "score": "32713501",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "34",
+      "player": "MrMEnglish",
+      "score": "32703594",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "35",
+      "player": "Krayn969",
+      "score": "32608597",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "36",
+      "player": "stephanigilliam",
+      "score": "32556535",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "37",
+      "player": "ChimeraChick",
+      "score": "32535812",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "38",
+      "player": "EggbertEinstein",
+      "score": "32479534",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "39",
+      "player": "Gnome Zane",
+      "score": "32407243",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "40",
+      "player": "Idahotchrpresso",
+      "score": "32400315",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "41",
+      "player": "ooJarem.",
+      "score": "32358293",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "42",
+      "player": "vàlchalla",
+      "score": "32292382",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "43",
+      "player": "MrBpresso",
+      "score": "32286487",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "44",
+      "player": "LegendaryYolker",
+      "score": "32252919",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "45",
+      "player": "CokeBoss11",
+      "score": "32252679",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "46",
+      "player": "Suz_Extra",
+      "score": "32242156",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "47",
+      "player": "sunnygirl1404",
+      "score": "32236210",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "48",
+      "player": "GrimmPeeper1",
+      "score": "32205839",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "49",
+      "player": "ChuckFinley01",
+      "score": "32205610",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "50",
+      "player": "KraZe3rd",
+      "score": "32065905",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "51",
+      "player": "johnnycashmachine32",
+      "score": "32021704",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "52",
+      "player": "whatisthisthingiask",
+      "score": "32017840",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "53",
+      "player": "Taciturn Tactician",
+      "score": "32016532",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "54",
+      "player": "SorkyStorious",
+      "score": "31992497",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "55",
+      "player": "EggscapeCat",
+      "score": "31919514",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "56",
+      "player": "gruntibular",
+      "score": "31899875",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "57",
+      "player": "mennoo1996",
+      "score": "31850546",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "58",
+      "player": "SuFFuH",
+      "score": "31789115",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "59",
+      "player": "F2PandMavWantT4Ldef",
+      "score": "31768413",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "60",
+      "player": "LousyCurve15",
+      "score": "31687661",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "61",
+      "player": "Intrinsica1",
+      "score": "31675768",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "62",
+      "player": "Sirspresso",
+      "score": "31665256",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "63",
+      "player": "E7 *",
+      "score": "31584049",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "64",
+      "player": "ImproperInteggrals",
+      "score": "31580009",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "65",
+      "player": "MiNiViNi13",
+      "score": "31474843",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "66",
+      "player": "pinkjaff",
+      "score": "31447240",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "67",
+      "player": "ooLvFarias",
+      "score": "31436039",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "68",
+      "player": "aggiemd91",
+      "score": "31425330",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "69",
+      "player": "413FourThirteen413",
+      "score": "31418399",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "70",
+      "player": "el etc.",
+      "score": "31408436",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "71",
+      "player": ":-(r*14)-:",
+      "score": "31333221",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "72",
+      "player": "Azzipresso",
+      "score": "31310078",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "73",
+      "player": "wizpresso",
+      "score": "31252886",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "74",
+      "player": "MahargSmash",
+      "score": "31201535",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "75",
+      "player": "mavtxrx",
+      "score": "31198612",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "76",
+      "player": "Scarlet Coat",
+      "score": "31176613",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "77",
+      "player": "TheHomicider",
+      "score": "31131876",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "78",
+      "player": "CelestialPenguin55",
+      "score": "31128883",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "79",
+      "player": "Chanrosie1",
+      "score": "31118834",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "80",
+      "player": "TheKingu1n",
+      "score": "31095974",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "81",
+      "player": "CoolJazzed",
+      "score": "31094388",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "82",
+      "player": "AmberRhino44",
+      "score": "31051656",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "83",
+      "player": "DaRuhlio",
+      "score": "31051550",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "84",
+      "player": "FíreWavePhantom",
+      "score": "30989725",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "85",
+      "player": "mistycat64",
+      "score": "30936663",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "86",
+      "player": "ooAnmbia",
+      "score": "30796518",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "87",
+      "player": "lurrfin",
+      "score": "30741634",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "88",
+      "player": "n_barnett",
+      "score": "30729748",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "89",
+      "player": "Napful",
+      "score": "30667683",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "90",
+      "player": "Zannaxx",
+      "score": "30602742",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "91",
+      "player": "Saccco",
+      "score": "30564782",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "92",
+      "player": "EggscapeJameWsT",
+      "score": "30560529",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "93",
+      "player": "Nordic6666",
+      "score": "30547763",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "94",
+      "player": "GeorgeDaAnimal",
+      "score": "30544537",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "95",
+      "player": "j2arem",
+      "score": "30514277",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "96",
+      "player": "RiffRaff2424",
+      "score": "30498045",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "97",
+      "player": "Ooyevaar77",
+      "score": "30441977",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "98",
+      "player": "sircrushington",
+      "score": "30412980",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "99",
+      "player": "XByte541",
+      "score": "30370040",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "100",
+      "player": "PerfectGremlin2051",
+      "score": "30363549",
+      "source": "ei_worker"
+    }
+  ]
+}
