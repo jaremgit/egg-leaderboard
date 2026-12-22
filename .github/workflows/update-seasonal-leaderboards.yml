@@ -1,8 +1,8 @@
 name: Update Seasonal Leaderboards
 
 on:
-   schedule:
-    - cron: '1 8,20 * * *'
+  schedule:
+    - cron: '1 0,4,8,12,16,20 * * *'
       timezone: 'America/Los_Angeles'
 workflow_dispatch:
   push:
