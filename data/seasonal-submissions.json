@@ -92,7 +92,7 @@
     {
       "scope": "fall_2025",
       "seasonName": "Fall 2025",
-      "rank": "2890",
+      "rank": "2892",
       "player": "j3arem",
       "score": "727831",
       "source": "submission"
@@ -124,9 +124,9 @@
     {
       "scope": "fall_2026",
       "seasonName": "Fall 2026",
-      "rank": "378",
+      "rank": "389",
       "player": "j3arem",
-      "score": "484711",
+      "score": "938469",
       "source": "submission"
     },
     {
@@ -180,7 +180,7 @@
     {
       "scope": "spring_2023",
       "seasonName": "Spring 2023",
-      "rank": "9123",
+      "rank": "8972",
       "player": "j3arem",
       "score": "118444",
       "source": "submission"
@@ -228,7 +228,7 @@
     {
       "scope": "spring_2024",
       "seasonName": "Spring 2024",
-      "rank": "32806",
+      "rank": "32577",
       "player": "j3arem",
       "score": "69218",
       "source": "submission"
@@ -260,7 +260,7 @@
     {
       "scope": "spring_2025",
       "seasonName": "Spring 2025",
-      "rank": "490",
+      "rank": "484",
       "player": "j3arem",
       "score": "841550",
       "source": "submission"
@@ -340,7 +340,7 @@
     {
       "scope": "summer_2023",
       "seasonName": "Summer 2023",
-      "rank": "37162",
+      "rank": "36487",
       "player": "j3arem",
       "score": "36164",
       "source": "submission"
@@ -388,7 +388,7 @@
     {
       "scope": "summer_2024",
       "seasonName": "Summer 2024",
-      "rank": "722",
+      "rank": "724",
       "player": "j3arem",
       "score": "709505",
       "source": "submission"
@@ -420,7 +420,7 @@
     {
       "scope": "summer_2025",
       "seasonName": "Summer 2025",
-      "rank": "489",
+      "rank": "487",
       "player": "j3arem",
       "score": "872535",
       "source": "submission"
@@ -540,7 +540,7 @@
     {
       "scope": "winter_2025",
       "seasonName": "Winter 2025",
-      "rank": "516",
+      "rank": "510",
       "player": "j3arem",
       "score": "826612",
       "source": "submission"
@@ -572,7 +572,7 @@
     {
       "scope": "winter_2026",
       "seasonName": "Winter 2026",
-      "rank": "348",
+      "rank": "349",
       "player": "j3arem",
       "score": "920307",
       "source": "submission"
@@ -591,6 +591,14 @@
       "rank": "860",
       "player": "SecondSmylie",
       "score": "865056",
+      "source": "submission"
+    },
+    {
+      "scope": "winter_2027",
+      "seasonName": "Winter 2027",
+      "rank": "412",
+      "player": "j3arem",
+      "score": "67353",
       "source": "submission"
     },
     {
