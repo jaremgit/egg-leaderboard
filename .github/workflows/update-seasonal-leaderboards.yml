@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '1 0,4,8,12,16,20 * * *'
       timezone: 'America/Los_Angeles'
-workflow_dispatch:
+  workflow_dispatch:
   push:
     branches:
       - main
