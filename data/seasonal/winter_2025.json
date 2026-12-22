@@ -1,7 +1,7 @@
 {
   "scope": "winter_2025",
   "name": "Winter 2025",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-22",
   "entries": [
     {
       "rank": "1",
@@ -287,7 +287,7 @@
     },
     {
       "rank": "48",
-      "player": "blerac",
+      "player": "ooBlerac",
       "score": "970739",
       "source": "ei_worker"
     },

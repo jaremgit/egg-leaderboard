@@ -1,5 +1,5 @@
 {
-  "currentScope": "fall_2026",
+  "currentScope": "winter_2027",
   "seasons": [
     {
       "scope": "spring_2023",
@@ -60,6 +60,10 @@
     {
       "scope": "fall_2026",
       "name": "Fall 2026"
+    },
+    {
+      "scope": "winter_2027",
+      "name": "Winter 2027"
     }
   ]
 }
