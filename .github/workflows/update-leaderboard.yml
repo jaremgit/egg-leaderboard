@@ -2,9 +2,9 @@ name: Update Leaderboard Data
 
 on:
   schedule:
-    # Run every Monday and Friday at 7:00 AM Los Angeles time (2 PM UTC during PDT, 3 PM UTC during PST)
-    # Using 2 PM UTC for best year-round coverage
-    - cron: '0 14 * * 1,5'
+    # Run daily at 8:30 AM and 8:30 PM Los Angeles time
+    - cron: '30 8,20 * * *'
+      timezone: 'America/Los_Angeles'
   # Allow manual trigger
   workflow_dispatch:
 
