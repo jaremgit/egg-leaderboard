@@ -50,8 +50,10 @@ jobs:
             process.exit(1);
           }
 
-          // Get today's date in YYYY-MM-DD format
-          const today = new Date().toISOString().split('T')[0];
+          // Get today's date in YYYY-MM-DD format (California time)
+          const today = new Date().toLocaleDateString('sv-SE', {
+            timeZone: 'America/Los_Angeles'
+          });
           const dataDir = 'data';
 
           // Ensure data directory exists
