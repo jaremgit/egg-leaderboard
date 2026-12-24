@@ -1,7 +1,7 @@
 {
   "scope": "winter_2027",
   "name": "Winter 2027",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "entries": [
     {
       "rank": "1",
@@ -413,7 +413,7 @@
     },
     {
       "rank": "69",
-      "player": "[redacted]",
+      "player": "AppropriateNiceName",
       "score": "70504",
       "source": "ei_worker"
     },
