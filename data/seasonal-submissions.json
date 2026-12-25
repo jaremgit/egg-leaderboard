@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-25",
   "entries": [
     {
       "scope": "fall_2023",
@@ -20,6 +20,14 @@
     {
       "scope": "fall_2023",
       "seasonName": "Fall 2023",
+      "rank": "87",
+      "player": "ooJarem.",
+      "score": "847870",
+      "source": "submission"
+    },
+    {
+      "scope": "fall_2023",
+      "seasonName": "Fall 2023",
       "rank": "900",
       "player": "j2arem",
       "score": "644677",
@@ -30,6 +38,14 @@
       "seasonName": "Fall 2024",
       "rank": "22",
       "player": "jarem.",
+      "score": "928706",
+      "source": "submission"
+    },
+    {
+      "scope": "fall_2024",
+      "seasonName": "Fall 2024",
+      "rank": "22",
+      "player": "ooJarem.",
       "score": "928706",
       "source": "submission"
     },
@@ -62,6 +78,14 @@
       "seasonName": "Fall 2025",
       "rank": "25",
       "player": "jarem.",
+      "score": "962874",
+      "source": "submission"
+    },
+    {
+      "scope": "fall_2025",
+      "seasonName": "Fall 2025",
+      "rank": "25",
+      "player": "ooJarem.",
       "score": "962874",
       "source": "submission"
     },
@@ -103,6 +127,14 @@
       "rank": "9998",
       "player": "j4arem",
       "score": "507842",
+      "source": "submission"
+    },
+    {
+      "scope": "fall_2026",
+      "seasonName": "Fall 2026",
+      "rank": "11",
+      "player": "ooJarem.",
+      "score": "990238",
       "source": "submission"
     },
     {
@@ -164,6 +196,14 @@
     {
       "scope": "spring_2023",
       "seasonName": "Spring 2023",
+      "rank": "951",
+      "player": "ooJarem.",
+      "score": "249670",
+      "source": "submission"
+    },
+    {
+      "scope": "spring_2023",
+      "seasonName": "Spring 2023",
       "rank": "958",
       "player": "jarem.",
       "score": "249670",
@@ -220,6 +260,14 @@
     {
       "scope": "spring_2024",
       "seasonName": "Spring 2024",
+      "rank": "57",
+      "player": "ooJarem.",
+      "score": "841298",
+      "source": "submission"
+    },
+    {
+      "scope": "spring_2024",
+      "seasonName": "Spring 2024",
       "rank": "267",
       "player": "j2arem",
       "score": "757234",
@@ -238,6 +286,14 @@
       "seasonName": "Spring 2025",
       "rank": "17",
       "player": "jarem.",
+      "score": "990099",
+      "source": "submission"
+    },
+    {
+      "scope": "spring_2025",
+      "seasonName": "Spring 2025",
+      "rank": "17",
+      "player": "ooJarem.",
       "score": "990099",
       "source": "submission"
     },
@@ -270,6 +326,14 @@
       "seasonName": "Spring 2026",
       "rank": "29",
       "player": "jarem.",
+      "score": "975210",
+      "source": "submission"
+    },
+    {
+      "scope": "spring_2026",
+      "seasonName": "Spring 2026",
+      "rank": "29",
+      "player": "ooJarem.",
       "score": "975210",
       "source": "submission"
     },
@@ -324,6 +388,14 @@
     {
       "scope": "summer_2023",
       "seasonName": "Summer 2023",
+      "rank": "370",
+      "player": "ooJarem.",
+      "score": "777626",
+      "source": "submission"
+    },
+    {
+      "scope": "summer_2023",
+      "seasonName": "Summer 2023",
       "rank": "375",
       "player": "jarem.",
       "score": "777626",
@@ -372,6 +444,14 @@
     {
       "scope": "summer_2024",
       "seasonName": "Summer 2024",
+      "rank": "18",
+      "player": "ooJarem.",
+      "score": "949037",
+      "source": "submission"
+    },
+    {
+      "scope": "summer_2024",
+      "seasonName": "Summer 2024",
       "rank": "28",
       "player": "SmylieKylie86",
       "score": "939228",
@@ -398,6 +478,14 @@
       "seasonName": "Summer 2025",
       "rank": "42",
       "player": "jarem.",
+      "score": "1012414",
+      "source": "submission"
+    },
+    {
+      "scope": "summer_2025",
+      "seasonName": "Summer 2025",
+      "rank": "42",
+      "player": "ooJarem.",
       "score": "1012414",
       "source": "submission"
     },
@@ -446,6 +534,14 @@
       "seasonName": "Summer 2026",
       "rank": "34",
       "player": "jarem.",
+      "score": "1040735",
+      "source": "submission"
+    },
+    {
+      "scope": "summer_2026",
+      "seasonName": "Summer 2026",
+      "rank": "34",
+      "player": "ooJarem.",
       "score": "1040735",
       "source": "submission"
     },
@@ -508,6 +604,14 @@
     {
       "scope": "winter_2024",
       "seasonName": "Winter 2024",
+      "rank": "802",
+      "player": "ooJarem.",
+      "score": "730394",
+      "source": "submission"
+    },
+    {
+      "scope": "winter_2024",
+      "seasonName": "Winter 2024",
       "rank": "1725",
       "player": "j2arem",
       "score": "634057",
@@ -518,6 +622,14 @@
       "seasonName": "Winter 2025",
       "rank": "39",
       "player": "jarem.",
+      "score": "974447",
+      "source": "submission"
+    },
+    {
+      "scope": "winter_2025",
+      "seasonName": "Winter 2025",
+      "rank": "39",
+      "player": "ooJarem.",
       "score": "974447",
       "source": "submission"
     },
@@ -550,6 +662,14 @@
       "seasonName": "Winter 2026",
       "rank": "22",
       "player": "jarem.",
+      "score": "973293",
+      "source": "submission"
+    },
+    {
+      "scope": "winter_2026",
+      "seasonName": "Winter 2026",
+      "rank": "22",
+      "player": "ooJarem.",
       "score": "973293",
       "source": "submission"
     },
@@ -591,6 +711,14 @@
       "rank": "860",
       "player": "SecondSmylie",
       "score": "865056",
+      "source": "submission"
+    },
+    {
+      "scope": "winter_2027",
+      "seasonName": "Winter 2027",
+      "rank": "359",
+      "player": "ooJarem.",
+      "score": "68493",
       "source": "submission"
     },
     {
