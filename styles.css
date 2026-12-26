@@ -1201,13 +1201,13 @@ td.snapshot-gap-cell {
 .seasonal-snapshot-table td.snapshot-gap-cell {
   color: var(--text);
   font-variant-numeric: tabular-nums;
-  text-align: right;
+  text-align: center;
 }
 
 .seasonal-snapshot-table td.snapshot-first-gap-cell {
   color: var(--gold);
   font-variant-numeric: tabular-nums;
-  text-align: right;
+  text-align: center;
 }
 
 .leaderboard-card .snapshot-table th,
@@ -1224,8 +1224,23 @@ td.snapshot-gap-cell {
 }
 
 .leaderboard-card .snapshot-table .player-name-cell,
-.leaderboard-card .seasonal-snapshot-table .player-name-cell {
+.leaderboard-card .seasonal-snapshot-table .player-name-cell,
+.seasonal-history-table .player-name-cell {
   text-align: left;
+}
+
+.seasonal-history-table th,
+.seasonal-history-table td {
+  text-align: center;
+}
+
+.seasonal-history-table .player-name-cell {
+  text-align: left;
+}
+
+.seasonal-history-table th:last-child,
+.seasonal-history-table td:last-child {
+  text-align: center;
 }
 
 tbody tr {
