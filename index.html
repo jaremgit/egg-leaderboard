@@ -249,13 +249,16 @@
         may be incomplete.
       </div>
 
-      <div class="table-wrapper">
-        <table>
+      <p class="table-scroll-hint">Swipe horizontally to view all columns</p>
+      <div class="table-wrapper" role="region" aria-label="All-time snapshot leaderboard" tabindex="0">
+        <table class="snapshot-table">
           <thead>
             <tr>
               <th>Rank</th>
               <th>Player</th>
               <th>Total score</th>
+              <th title="Score difference from the player ranked immediately above">Gap to Next</th>
+              <th>Gap to 1st</th>
             </tr>
           </thead>
           <tbody id="leaderboard-body"></tbody>
@@ -362,13 +365,15 @@
           Each seasonal leaderboard shows the top 100 recorded players for that season. The latest results are kept on this site.
         </div>
 
-        <div class="table-wrapper">
+        <p class="table-scroll-hint">Swipe horizontally to view all columns</p>
+        <div class="table-wrapper" role="region" aria-label="Seasonal snapshot leaderboard" tabindex="0">
           <table class="seasonal-results-table seasonal-snapshot-table">
             <thead>
               <tr>
                 <th>Rank</th>
                 <th>Player</th>
                 <th>Total score</th>
+                <th title="Score difference from the player ranked immediately above">Gap to Next</th>
                 <th>Gap to 1st</th>
               </tr>
             </thead>

@@ -700,43 +700,76 @@ select:focus {
 
 .table-wrapper {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-color: var(--border-light) transparent;
 }
 
-/* On narrow screens, force the table into a fixed layout so the score
-   column always stays fully visible - the player name column shrinks and
-   truncates with "..." instead of pushing the score off-screen. */
-@media (max-width: 600px) {
+.table-wrapper:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.table-scroll-hint {
+  display: none;
+}
+
+/* Keep score columns compact on tablets and phones while letting player
+   names use any extra room; scroll if minimum column widths do not fit. */
+@media (max-width: 800px) {
   .leaderboard-card table {
     table-layout: fixed;
     width: 100%;
   }
 
+  .leaderboard-card .snapshot-table {
+    min-width: 480px;
+  }
+
+  .leaderboard-card .seasonal-snapshot-table {
+    min-width: 550px;
+  }
+
+  .leaderboard-card .snapshot-table th,
+  .leaderboard-card .seasonal-snapshot-table th {
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.2;
+  }
+
+  .table-scroll-hint {
+    display: block;
+    margin: 0 15px 8px;
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-align: right;
+  }
+
   .leaderboard-card td,
   .leaderboard-card th {
     white-space: nowrap;
+    padding: 11px 8px;
   }
 
   .leaderboard-card td:first-child,
   .leaderboard-card th:first-child {
     width: 50px;
-    padding-left: 12px;
-    padding-right: 8px;
+    padding-left: 8px;
   }
 
   .leaderboard-card td:nth-child(2),
   .leaderboard-card th:nth-child(2) {
-    width: auto;
+    width: 10ch;
+    min-width: 10ch;
     overflow: hidden;
     text-overflow: ellipsis;
-    padding-left: 8px;
-    padding-right: 8px;
   }
 
-  .leaderboard-card td:last-child,
-  .leaderboard-card th:last-child {
-    width: 100px;
-    padding-left: 8px;
-    padding-right: 12px;
+  .leaderboard-card .snapshot-table td:nth-child(n + 3),
+  .leaderboard-card .snapshot-table th:nth-child(n + 3),
+  .leaderboard-card .seasonal-snapshot-table td:nth-child(n + 3),
+  .leaderboard-card .seasonal-snapshot-table th:nth-child(n + 3) {
+    width: 10ch;
+    min-width: 10ch;
   }
 }
 
@@ -1128,6 +1161,19 @@ th:last-child {
   text-align: right;
 }
 
+.snapshot-score-cell,
+td.snapshot-first-gap-cell {
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+td.snapshot-gap-cell {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
 .seasonal-results-table th:nth-last-child(2),
 .seasonal-results-table td:nth-last-child(2) {
   width: 1%;
@@ -1150,6 +1196,18 @@ th:last-child {
 
 .seasonal-results-table td:last-child {
   color: var(--text-soft);
+}
+
+.seasonal-snapshot-table td.snapshot-gap-cell {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.seasonal-snapshot-table td.snapshot-first-gap-cell {
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
 }
 
 tbody tr {
@@ -1251,6 +1309,24 @@ tbody tr:hover {
     padding: 13px 15px;
   }
 
+  .leaderboard-card .snapshot-table th,
+  .leaderboard-card .snapshot-table td,
+  .leaderboard-card .seasonal-snapshot-table th,
+  .leaderboard-card .seasonal-snapshot-table td {
+    padding: 9px 4px;
+  }
+
+  .leaderboard-card .snapshot-table td,
+  .leaderboard-card .seasonal-snapshot-table td {
+    font-size: 0.75rem;
+  }
+
+  .leaderboard-card .snapshot-table th,
+  .leaderboard-card .seasonal-snapshot-table th {
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+  }
+
   .notice {
     margin-right: 15px;
     margin-left: 15px;
@@ -1267,6 +1343,20 @@ tbody tr:hover {
 }
 
 @media (max-width: 450px) {
+  .leaderboard-card .snapshot-table {
+    min-width: 390px;
+  }
+
+  .leaderboard-card .seasonal-snapshot-table {
+    min-width: 450px;
+  }
+
+  .leaderboard-card td:nth-child(2),
+  .leaderboard-card th:nth-child(2) {
+    width: 9ch;
+    min-width: 9ch;
+  }
+
   .leaderboard-view-toggle {
     gap: 5px;
     padding: 5px;

@@ -488,15 +488,19 @@ async function loadLeaderboard(date) {
     const sortedEntries = [...mergedEntries].sort(
       (a, b) => Number(a.rank) - Number(b.rank)
     );
+    const firstPlaceScore = sortedEntries.find(entry => Number(entry.rank) === 1)?.score;
 
-    sortedEntries.forEach(entry => {
+    sortedEntries.forEach((entry, index) => {
       const row = document.createElement("tr");
       const displayName = normalizePlayerName(entry.player);
+      const previousEntry = sortedEntries[index - 1];
 
       row.innerHTML = `
         <td>${formatRank(entry.rank)}${getRankMedal(Number(entry.rank)) ? ` ${getRankMedal(Number(entry.rank))}` : ""}</td>
         <td class="player-name-cell" tabindex="0" role="button">${escapeHtml(displayName)}</td>
-        <td>${formatScore(entry.score)}</td>
+        <td class="snapshot-score-cell">${formatScore(entry.score)}</td>
+        <td class="snapshot-gap-cell">${previousEntry ? formatScoreGap(previousEntry.score, entry.score) : "—"}</td>
+        <td class="snapshot-first-gap-cell">${formatSeasonalScoreGap(entry.score, firstPlaceScore)}</td>
       `;
 
       // Clicking (or pressing Enter/Space on) a player's name jumps to the
@@ -519,7 +523,7 @@ async function loadLeaderboard(date) {
       const row = document.createElement("tr");
 
       row.innerHTML = `
-        <td colspan="3">No entries recorded for this date.</td>
+        <td colspan="5">No entries recorded for this date.</td>
       `;
 
       leaderboardBody.appendChild(row);
@@ -744,14 +748,16 @@ function renderSeasonalLeaderboard(scope) {
 
   [...combinedEntries]
     .sort((a, b) => Number(a.rank) - Number(b.rank))
-    .forEach(entry => {
+    .forEach((entry, index, sortedEntries) => {
       const displayName = normalizePlayerName(entry.player);
       const row = document.createElement("tr");
+      const previousEntry = sortedEntries[index - 1];
       row.innerHTML = `
         <td>${formatRank(entry.rank)}${getRankMedal(Number(entry.rank)) ? ` ${getRankMedal(Number(entry.rank))}` : ""}</td>
         <td class="player-name-cell" tabindex="0" role="button">${escapeHtml(displayName)}</td>
-        <td>${formatScore(entry.score)}</td>
-        <td>${formatSeasonalScoreGap(entry.score, firstPlaceScore)}</td>
+        <td class="snapshot-score-cell">${formatScore(entry.score)}</td>
+        <td class="snapshot-gap-cell">${previousEntry ? formatScoreGap(previousEntry.score, entry.score) : "—"}</td>
+        <td class="snapshot-first-gap-cell">${formatSeasonalScoreGap(entry.score, firstPlaceScore)}</td>
       `;
 
       const nameCell = row.querySelector(".player-name-cell");
@@ -778,10 +784,14 @@ function getSeasonalEntries(season) {
 }
 
 function formatSeasonalScoreGap(score, firstPlaceScore) {
-  const playerScore = Number(String(score).replaceAll(",", "").trim());
-  const numericFirstPlaceScore = Number(String(firstPlaceScore ?? "").replaceAll(",", "").trim());
-  const gap = Number.isFinite(playerScore) && Number.isFinite(numericFirstPlaceScore)
-    ? Math.max(0, numericFirstPlaceScore - playerScore)
+  return formatScoreGap(firstPlaceScore, score);
+}
+
+function formatScoreGap(higherScore, lowerScore) {
+  const numericHigherScore = Number(String(higherScore ?? "").replaceAll(",", "").trim());
+  const numericLowerScore = Number(String(lowerScore ?? "").replaceAll(",", "").trim());
+  const gap = Number.isFinite(numericHigherScore) && Number.isFinite(numericLowerScore)
+    ? Math.max(0, numericHigherScore - numericLowerScore)
     : null;
 
   return gap === null ? "—" : formatScore(gap);
