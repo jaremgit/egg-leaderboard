@@ -1210,6 +1210,24 @@ td.snapshot-gap-cell {
   text-align: right;
 }
 
+.leaderboard-card .snapshot-table th,
+.leaderboard-card .seasonal-snapshot-table th {
+  text-align: center;
+}
+
+.leaderboard-card .snapshot-table td:first-child,
+.leaderboard-card .seasonal-snapshot-table td:first-child,
+.leaderboard-card .snapshot-score-cell,
+.leaderboard-card .snapshot-gap-cell,
+.leaderboard-card .snapshot-first-gap-cell {
+  text-align: center;
+}
+
+.leaderboard-card .snapshot-table .player-name-cell,
+.leaderboard-card .seasonal-snapshot-table .player-name-cell {
+  text-align: left;
+}
+
 tbody tr {
   transition: background 0.15s ease;
 }
