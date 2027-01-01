@@ -1,7 +1,7 @@
 {
   "scope": "fall_2026",
   "name": "Fall 2026",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "entries": [
     {
       "rank": "1",
@@ -581,20 +581,20 @@
     },
     {
       "rank": "97",
+      "player": "ChimeraChick",
+      "score": "980416",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "98",
       "player": "mistycat64",
       "score": "980083",
       "source": "ei_worker"
     },
     {
-      "rank": "98",
+      "rank": "99",
       "player": "Tanders843",
       "score": "980029",
-      "source": "ei_worker"
-    },
-    {
-      "rank": "99",
-      "player": "ChimeraChick",
-      "score": "979783",
       "source": "ei_worker"
     },
     {
