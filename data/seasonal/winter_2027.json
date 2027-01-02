@@ -1,7 +1,7 @@
 {
   "scope": "winter_2027",
   "name": "Winter 2027",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "entries": [
     {
       "rank": "1",
@@ -341,68 +341,68 @@
     },
     {
       "rank": "57",
-      "player": "HickChickspresso",
-      "score": "144223",
-      "source": "ei_worker"
-    },
-    {
-      "rank": "58",
       "player": "Krayn969",
       "score": "144198",
       "source": "ei_worker"
     },
     {
-      "rank": "59",
+      "rank": "58",
       "player": "DisapprovingCat9",
       "score": "144194",
       "source": "ei_worker"
     },
     {
-      "rank": "60",
+      "rank": "59",
       "player": "OverEasious",
       "score": "144189",
       "source": "ei_worker"
     },
     {
-      "rank": "61",
+      "rank": "60",
       "player": "ooIceman",
       "score": "144187",
       "source": "ei_worker"
     },
     {
-      "rank": "62",
+      "rank": "61",
       "player": "releasethequacken8",
       "score": "144166",
       "source": "ei_worker"
     },
     {
-      "rank": "63",
+      "rank": "62",
       "player": "NightHawkRVA",
       "score": "144165",
       "source": "ei_worker"
     },
     {
-      "rank": "64",
+      "rank": "63",
       "player": "TheW4TO",
       "score": "144162",
       "source": "ei_worker"
     },
     {
-      "rank": "65",
+      "rank": "64",
       "player": "theEriksson04",
       "score": "144154",
       "source": "ei_worker"
     },
     {
-      "rank": "66",
+      "rank": "65",
       "player": "j2arem",
       "score": "144130",
       "source": "ei_worker"
     },
     {
-      "rank": "67",
+      "rank": "66",
       "player": "lashes77",
       "score": "144108",
+      "source": "ei_worker"
+    },
+    {
+      "rank": "67",
+      "player": "HickChickspresso",
+      "score": "144104",
       "source": "ei_worker"
     },
     {
